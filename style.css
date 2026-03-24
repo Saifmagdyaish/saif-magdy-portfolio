@@ -1,0 +1,48 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: #ffffff;
+    text-align: center;
+}
+
+header {
+    padding: 40px;
+    background: #1a1a1a;
+}
+
+.profile {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #fff;
+}
+
+h1 {
+    margin: 10px 0 5px;
+}
+
+h2 {
+    color: #aaa;
+    font-weight: normal;
+}
+
+section {
+    padding: 30px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    padding: 8px;
+}
+
+footer {
+    padding: 20px;
+    background: #1a1a1a;
+    margin-top: 20px;
+}
